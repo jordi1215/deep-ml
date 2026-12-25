@@ -2,7 +2,7 @@
 
 My machine learning practice from [Deep-ML](https://www.deep-ml.com). Every solution here was written by hand.
 
-**10** solved · 2 problems · 0 labs · 1 math · 7 intuition
+**11** solved · 2 problems · 0 labs · 1 math · 8 intuition
 
 ![Coverage](./coverage.svg)
 
@@ -32,6 +32,7 @@ My machine learning practice from [Deep-ML](https://www.deep-ml.com). Every solu
 | [Is the bet worth it?](https://www.deep-ml.com/intuition/fair-price) | easy | 2026-12-25 | [solution](intuition/fair-price-is-the-bet-worth-it) |
 | [Score a forecaster](https://www.deep-ml.com/intuition/score-a-forecaster) | easy | 2026-12-25 | [solution](intuition/score-a-forecaster-score-a-forecaster) |
 | [Scores into chances](https://www.deep-ml.com/intuition/scores-into-chances) | easy | 2026-12-25 | [solution](intuition/scores-into-chances-scores-into-chances) |
+| [Too big for the computer](https://www.deep-ml.com/intuition/too-big-for-the-computer) | easy | 2026-12-25 | [solution](intuition/too-big-for-the-computer-too-big-for-the-computer) |
 
 ---
 
